@@ -1,28 +1,28 @@
 PODS:
-  - GGPermission/Calendar (1.0.2):
+  - GGPermission/Calendar (1.0.3):
     - GGPermission/Core
     - GGWindowManager
-  - GGPermission/Camera (1.0.2):
+  - GGPermission/Camera (1.0.3):
     - GGPermission/Core
     - GGWindowManager
-  - GGPermission/Contacts (1.0.2):
+  - GGPermission/Contacts (1.0.3):
     - GGPermission/Core
     - GGWindowManager
-  - GGPermission/Core (1.0.2):
+  - GGPermission/Core (1.0.3):
     - GGWindowManager
-  - GGPermission/Health (1.0.2):
+  - GGPermission/Health (1.0.3):
     - GGPermission/Core
     - GGWindowManager
-  - GGPermission/Location (1.0.2):
+  - GGPermission/Location (1.0.3):
     - GGPermission/Core
     - GGWindowManager
-  - GGPermission/Microphone (1.0.2):
+  - GGPermission/Microphone (1.0.3):
     - GGPermission/Core
     - GGWindowManager
-  - GGPermission/Notification (1.0.2):
+  - GGPermission/Notification (1.0.3):
     - GGPermission/Core
     - GGWindowManager
-  - GGPermission/Photo (1.0.2):
+  - GGPermission/Photo (1.0.3):
     - GGPermission/Core
     - GGWindowManager
   - GGWindowManager (0.1.1)
@@ -46,9 +46,9 @@ EXTERNAL SOURCES:
     :path: "../"
 
 SPEC CHECKSUMS:
-  GGPermission: c952b30581e3846635ab28b9812d663ef9b81772
+  GGPermission: add2fe81caf2038539decc6a1cbeb6de2786f659
   GGWindowManager: 8ac51a5fd7e30605ac7a2550eb3362bc9565f969
 
-PODFILE CHECKSUM: 8755206053644929f4d79df4a276e3942791c0e9
+PODFILE CHECKSUM: 6a60b2037e2a32f0e069f59caf10632c64dd453e
 
 COCOAPODS: 1.17.0
