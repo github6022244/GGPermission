@@ -25,7 +25,7 @@ PODS:
   - GGPermission/Photo (1.0.3):
     - GGPermission/Core
     - GGWindowManager
-  - GGWindowManager (0.1.1)
+  - GGWindowManager (0.1.3)
 
 DEPENDENCIES:
   - GGPermission/Calendar (from `../`)
@@ -38,7 +38,7 @@ DEPENDENCIES:
   - GGPermission/Photo (from `../`)
 
 SPEC REPOS:
-  trunk:
+  https://github.com/github6022244/GGPodSpecs.git:
     - GGWindowManager
 
 EXTERNAL SOURCES:
@@ -47,8 +47,8 @@ EXTERNAL SOURCES:
 
 SPEC CHECKSUMS:
   GGPermission: add2fe81caf2038539decc6a1cbeb6de2786f659
-  GGWindowManager: 8ac51a5fd7e30605ac7a2550eb3362bc9565f969
+  GGWindowManager: 1cb7ac0f1469c728d0214d49093bc821e1dc8167
 
-PODFILE CHECKSUM: 6a60b2037e2a32f0e069f59caf10632c64dd453e
+PODFILE CHECKSUM: 116139401eb39137e3a2a29b465d3786f1294504
 
 COCOAPODS: 1.17.0

@@ -13,6 +13,7 @@
 #import "GGWindowDefine.h"
 #import "GGWindowLogHelper.h"
 #import "GGWindowManager.h"
+#import "UIScene+GG.h"
 #import "UIWindow+GG.h"
 
 FOUNDATION_EXPORT double GGWindowManagerVersionNumber;

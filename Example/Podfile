@@ -1,5 +1,7 @@
 use_frameworks!
 
+source 'https://github.com/github6022244/GGPodSpecs.git'
+
 platform :ios, '15.0'
 
 target 'GGPermission_Example' do
