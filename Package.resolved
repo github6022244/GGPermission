@@ -1,0 +1,14 @@
+{
+  "pins" : [
+    {
+      "identity" : "ggwindowmanager",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/github6022244/GGWindowManager.git",
+      "state" : {
+        "revision" : "f0a547800133bf73729eadd6f1cd3251ca2190ce",
+        "version" : "1.0.0"
+      }
+    }
+  ],
+  "version" : 2
+}

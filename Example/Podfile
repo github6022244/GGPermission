@@ -30,7 +30,7 @@ target 'GGPermission_Example' do
   pod 'GGPermission/Contacts',     :path => '../'
   pod 'GGPermission/Notification', :path => '../'
   pod 'GGPermission/Calendar',     :path => '../'
-#  pod 'GGPermission/Bluetooth',    :path => '../'
+  pod 'GGPermission/Bluetooth',    :path => '../'
   pod 'GGPermission/Health',       :path => '../'
 
   target 'GGPermission_Tests' do

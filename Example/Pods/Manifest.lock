@@ -1,4 +1,7 @@
 PODS:
+  - GGPermission/Bluetooth (1.0.3):
+    - GGPermission/Core
+    - GGWindowManager
   - GGPermission/Calendar (1.0.3):
     - GGPermission/Core
     - GGWindowManager
@@ -28,6 +31,7 @@ PODS:
   - GGWindowManager (0.1.3)
 
 DEPENDENCIES:
+  - GGPermission/Bluetooth (from `../`)
   - GGPermission/Calendar (from `../`)
   - GGPermission/Camera (from `../`)
   - GGPermission/Contacts (from `../`)
@@ -49,6 +53,6 @@ SPEC CHECKSUMS:
   GGPermission: add2fe81caf2038539decc6a1cbeb6de2786f659
   GGWindowManager: 1cb7ac0f1469c728d0214d49093bc821e1dc8167
 
-PODFILE CHECKSUM: 116139401eb39137e3a2a29b465d3786f1294504
+PODFILE CHECKSUM: a6ac338f7f8889caefd3fe3a092f790e25ca7fd5
 
 COCOAPODS: 1.17.0

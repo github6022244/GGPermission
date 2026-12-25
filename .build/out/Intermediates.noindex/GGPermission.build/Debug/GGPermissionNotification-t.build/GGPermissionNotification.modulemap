@@ -1,0 +1,4 @@
+module GGPermissionNotification {
+umbrella "/Users/GG/Desktop/Work/iOS/DevToolkit/GGPermission/GGPermission/Classes/Notification"
+export *
+}

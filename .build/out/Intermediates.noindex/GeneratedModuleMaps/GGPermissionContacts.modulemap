@@ -1,0 +1,4 @@
+module GGPermissionContacts {
+umbrella "/Users/GG/Desktop/Work/iOS/DevToolkit/GGPermission/GGPermission/Classes/Contacts"
+export *
+}

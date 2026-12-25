@@ -1,0 +1,4 @@
+module GGPermissionBluetooth {
+umbrella "/Users/GG/Desktop/Work/iOS/DevToolkit/GGPermission/GGPermission/Classes/Bluetooth"
+export *
+}

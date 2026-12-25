@@ -1,0 +1,4 @@
+module GGPermissionMicrophone {
+umbrella "/Users/GG/Desktop/Work/iOS/DevToolkit/GGPermission/GGPermission/Classes/Microphone"
+export *
+}

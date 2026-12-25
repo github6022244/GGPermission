@@ -1,0 +1,4 @@
+module GGPermissionLocation {
+umbrella "/Users/GG/Desktop/Work/iOS/DevToolkit/GGPermission/GGPermission/Classes/Location"
+export *
+}

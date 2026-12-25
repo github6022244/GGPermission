@@ -1,0 +1,4 @@
+module GGPermissionHealth {
+umbrella "/Users/GG/Desktop/Work/iOS/DevToolkit/GGPermission/GGPermission/Classes/Health"
+export *
+}

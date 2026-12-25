@@ -1,0 +1,4 @@
+module GGPermissionPhoto {
+umbrella "/Users/GG/Desktop/Work/iOS/DevToolkit/GGPermission/GGPermission/Classes/Photo"
+export *
+}

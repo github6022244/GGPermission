@@ -1,0 +1,30 @@
+{
+  "object" : {
+    "artifacts" : [
+
+    ],
+    "dependencies" : [
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "ggwindowmanager",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/github6022244/GGWindowManager.git",
+          "name" : "GGWindowManager"
+        },
+        "state" : {
+          "checkoutState" : {
+            "revision" : "59ec42be66a3110857c982bbc9c2a1923a660cc0",
+            "version" : "0.1.13"
+          },
+          "name" : "sourceControlCheckout"
+        },
+        "subpath" : "GGWindowManager"
+      }
+    ],
+    "prebuilts" : [
+
+    ]
+  },
+  "version" : 7
+}
